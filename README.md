@@ -142,6 +142,12 @@
 
 ---
 
+# 실행 방법
+- 데이터: Kaggle Playground Series - Student Exam Score의 `train.csv`, `test.csv`를 `data/` 폴더에 두고 실행합니다.
+- 분석 코드 : [통계 분석](./Kaggle_시험점수예측_메인.ipynb) / [모델링·SHAP](./kaggle_시험점수예측_SHAP_.ipynb)
+
+---
+
 # 🔗 배지 및 이모지 공식 소스 링크
 | 용도 | 사이트 이름 | 링크 |
 | :--- | :--- | :--- |
